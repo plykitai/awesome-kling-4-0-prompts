@@ -1,0 +1,45 @@
+{
+  "schema_version": "plykit-awesome-prompts-v1",
+  "repo_name": "awesome-kling-4-0-prompts",
+  "model_slug": "kling-4-0",
+  "official_model_name": "Kling 4.0",
+  "official_maker": "Kuaishou",
+  "canonical_url": "https://plykit.ai/kling-4-0",
+  "lifecycle_status": "ACTIVE",
+  "modes": [
+    "text-to-video",
+    "image-to-video"
+  ],
+  "credit_summary_en": "Upfront credit quote shown before every run on Plykit (supports 5s/10s 720p & 1080p tiers; failures auto-refund 100%).",
+  "prompt_count": 4,
+  "prompts": [
+    {
+      "id": "kling-4-0-qs-1",
+      "title_en": "FPV flythrough",
+      "title_zh": "高速 FPV 穿行",
+      "mode": "text-to-video",
+      "file": "prompts/kling-4-0-qs-1.md"
+    },
+    {
+      "id": "kling-4-0-qs-2",
+      "title_en": "Subtle product push",
+      "title_zh": "静帧缓推特写",
+      "mode": "image-to-video",
+      "file": "prompts/kling-4-0-qs-2.md"
+    },
+    {
+      "id": "kling-4-0-qs-3",
+      "title_en": "Start-end keyframe",
+      "title_zh": "首尾帧定锚转场",
+      "mode": "first-last-frame",
+      "file": "prompts/kling-4-0-qs-3.md"
+    },
+    {
+      "id": "kling-4-0-qs-4",
+      "title_en": "3-beat commercial",
+      "title_zh": "三段式商业短片",
+      "mode": "multi-shot",
+      "file": "prompts/kling-4-0-qs-4.md"
+    }
+  ]
+}
